@@ -23,12 +23,28 @@
 2. [学习资料](https://learnblockchain.cn/docs/anchor/quickstart/solpg)
 3. [官网文档](https://solana.com/zh/docs)
 
-### 安装依赖
+## 安装依赖
 1. 安装依赖项，一键脚本和分步脚本
 2. 一键脚本：curl --proto '=https' --tlsv1.2 -sSfL https://solana-install.solana.workers.dev | bash
-3. 分布安装
-   - sudo apt update
-   - sudo apt-get install -y build-essential pkg-config libudev-dev llvm libclang-dev protobuf-compiler libssl-dev
-   - 安装rust：curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
-   - 安装 Solana CLI：sh -c "$(curl -sSfL https://release.anza.xyz/stable/install)"
-   - 设置path环境变量：export PATH="\$HOME/.local/share/solana/install/active_release/bin:\$PATH" 
+### 分步安装
+1. sudo apt update
+2. sudo apt-get install -y build-essential pkg-config libudev-dev llvm libclang-dev protobuf-compiler libssl-dev
+3. 安装rust：curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
+4. 安装 Solana CLI：sh -c "$(curl -sSfL https://release.anza.xyz/stable/install)"
+   - 设置path环境变量：
+   - export PATH="\$HOME/.local/share/solana/install/active_release/bin:\$PATH" 
+   - source ~/.bashrc
+   - solana --version
+   - 要稍后将 Solana CLI 更新到最新版本，您可以使用以下命令：agave-install update
+3. 安装 Anchor CLI：
+   - Anchor 版本管理器 (AVM) - 推荐的安装方法
+     - 升级rust版本：rustup update
+     - cargo install --git https://github.com/coral-xyz/anchor avm --force
+     - avm --version
+     - 安装anchor: avm install latest
+     - 使用anchor:avm use latest
+     - 安装指定版本anchor:avm install 0.30.1
+     - 使用指定版本anchor：avm use 0.30.1
+     - anchor --version
+   - 不使用 AVM - 直接从 GitHub 安装 
+     
