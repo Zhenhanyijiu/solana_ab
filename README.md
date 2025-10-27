@@ -29,9 +29,10 @@
 ### 分步安装
 1. sudo apt update
 2. sudo apt-get install -y build-essential pkg-config libudev-dev llvm libclang-dev protobuf-compiler libssl-dev
-3. 安装rust：curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
+3. 安装rust:curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
+            curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 4. 安装 Solana CLI：sh -c "$(curl -sSfL https://release.anza.xyz/stable/install)"
-   - 设置path环境变量：
+   - 设置path环境变量(不需要设置，wsl 上已经自动将环境变量添加进去了，只需要重启终端生效即可)：
    - export PATH="\$HOME/.local/share/solana/install/active_release/bin:\$PATH" 
    - source ~/.bashrc
    - solana --version
@@ -47,4 +48,20 @@
      - 使用指定版本anchor：avm use 0.30.1
      - anchor --version
    - 不使用 AVM - 直接从 GitHub 安装 
-     
+4. Yarn 安装
+   - npm install --global yarn
+   - anchor init anchor_project 创建一个anchor项目
+   - Rust 测试模板可通过 anchor init --test-template rust 使用
+
+### 创建项目
+1. 使用 cargo new rust-hello-world 创建一个rust 项目
+2. rust 基础
+3. cargo new
+4. cargo run
+5. cargo build
+6. cargo check
+7. cargo test
+### 文档
+https://chainmyway.com/
+
+### 
